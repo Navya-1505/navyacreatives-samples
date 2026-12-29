@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sample cafe website</title>
+<meta name="claude:search" content="A sample one-page website for a made-up neighbourhood cafe called Noonbird. It shows whether the cafe is open right now, a menu with category tabs and a dairy-free filter, opening hours, the story and directions. Bright persimmon and pink with an illustrated cup and bird. Also known as a cafe landing page, coffee shop template or restaurant site demo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;700&display=swap">
+<style>
+:root{--sun:#ff7a45;--pink:#ffd3dc;--plum:#2c0f2e;--white:#fff;--berry:#c4103f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--white);color:var(--plum);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--plum);background:var(--plum);color:#fff;font:700 16px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.line{background:transparent;color:var(--plum)}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--plum);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.note p{margin:auto}
+header{background:var(--sun);position:sticky;top:0;z-index:5}
+header .in{display:flex;align-items:center;gap:26px;min-height:64px}
+header b{font:400 26px Caprasimo,Georgia,serif;margin-right:auto}
+header a{text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:640px){header .in{gap:18px}header a{font-size:15px}}
+</style>
+<div class="note"><p>Sample website by Navya. Noonbird is a made-up cafe, so the menu, address and phone number are examples.</p></div>
+<header><nav class="in" aria-label="Main"><b data-f="name"></b><a href="#menu">Menu</a><a href="#story">Story</a><a href="#visit">Visit</a></nav></header>
+
+<style>
+.hero{background:var(--sun);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;gap:20px}
+.hero .txt{padding-block:clamp(30px,5vw,70px) clamp(64px,9vw,130px);align-self:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,6.2vw,76px)}
+.hero p{font-size:19px;margin:18px 0 24px;max-width:36ch}
+.now{display:inline-flex;font-size:16px;gap:10px;align-items:center;background:var(--white);border-radius:999px;padding:9px 18px;font-weight:700;margin-bottom:22px}
+.now i{width:12px;height:12px;border-radius:50%;background:var(--berry)}
+.now.open i{background:#0b8a4a}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{display:block;width:100%;height:auto;margin-bottom:-2px;overflow:visible}
+.steam path{animation:up 5s ease-in-out infinite alternate}
+.steam path:nth-child(2){animation-delay:-2s}
+@keyframes up{to{transform:translateY(-12px)}}
+@media(max-width:680px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .txt{padding-block:28px 6px}.hero svg{width:min(100%,400px);margin-inline:auto}}
+</style>
+<section class="hero"><div class="in">
+<div class="txt">
+<div class="now" id="now"><i></i><span>Checking today’s hours</span></div>
+<h1>Slow coffee for the middle of the day</h1>
+<p data-f="intro"></p>
+<div class="acts"><a class="btn" href="#menu">See the menu</a><a class="btn line" href="#visit">Get directions</a></div>
+</div>
+<svg viewBox="0 0 620 600" role="img" aria-label="A small bird sitting on the rim of a large coffee cup in front of a pale midday sun">
+<defs>
+<linearGradient id="cup" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffe9ee"/></linearGradient>
+<linearGradient id="cof" x1="0" x2="1"><stop offset="0" stop-color="#8a3b1f"/><stop offset="1" stop-color="#4b1a18"/></linearGradient>
+<clipPath id="cc"><path d="M128 268 Q134 500 262 528 H340 Q468 500 474 268Z"/></clipPath>
+<clipPath id="bc"><path d="M196 252 C150 236 142 170 184 136 C214 110 262 116 276 150 C300 160 344 186 378 176 C360 226 300 266 236 262Z"/></clipPath>
+</defs>
+<circle cx="320" cy="300" r="262" fill="#ffd3dc"/>
+<circle cx="320" cy="300" r="196" fill="#ffe6ea"/>
+<path d="M-1600 520 H2200 V600 H-1600Z" fill="#2c0f2e"/>
+<ellipse cx="352" cy="548" rx="262" ry="26" fill="#1c071e"/>
+<ellipse cx="301" cy="530" rx="236" ry="30" fill="#c4103f"/>
+<ellipse cx="301" cy="522" rx="236" ry="28" fill="#f0476f"/>
+<ellipse cx="301" cy="520" rx="130" ry="13" fill="#c4103f"/>
+<path d="M462 304 C560 286 570 430 436 434" fill="none" stroke="#f3c3ce" stroke-width="34" stroke-linecap="round"/>
+<path d="M462 298 C552 284 560 420 438 426" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+<path d="M128 268 Q134 500 262 528 H340 Q468 500 474 268Z" fill="url(#cup)"/>
+<g clip-path="url(#cc)">
+<path d="M370 250 H500 V560 H290 C360 500 392 400 370 250Z" fill="#f7ccd6"/>
+<path d="M100 372 C190 420 400 420 500 366 V414 C400 466 190 466 100 420Z" fill="#ff7a45"/>
+<path d="M376 400 C420 392 460 384 500 366 V414 C460 434 420 444 372 450Z" fill="#dd5a2b"/>
+</g>
+<ellipse cx="301" cy="268" rx="173" ry="34" fill="#fff"/>
+<ellipse cx="301" cy="270" rx="157" ry="26" fill="url(#cof)"/>
+<path d="M250 276 C280 260 330 262 356 274 C330 288 280 290 250 276Z" fill="#e9b48a"/>
+<path d="M274 276 C292 268 318 269 334 275 C316 283 292 284 274 276Z" fill="#8a3b1f"/>
+<g class="steam" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"><path d="M396 214 C376 182 418 160 398 124"/><path d="M438 222 C420 196 456 176 438 146"/></g>
+<path d="M210 254 L206 284 M240 260 L240 290" stroke="#2c0f2e" stroke-width="7" stroke-linecap="round"/>
+<path d="M352 184 L424 160 L404 196 L430 208 L350 214Z" fill="#7a0d33"/>
+<path d="M196 252 C150 236 142 170 184 136 C214 110 262 116 276 150 C300 160 344 186 378 176 C360 226 300 266 236 262Z" fill="#c4103f"/>
+<g clip-path="url(#bc)"><path d="M150 210 C200 262 320 250 390 170 V290 H140Z" fill="#96093a"/><ellipse cx="184" cy="222" rx="42" ry="48" fill="#ffd3dc"/></g>
+<path d="M232 184 C268 172 322 190 350 200 C316 236 252 238 232 184Z" fill="#7a0d33"/>
+<path d="M246 194 C276 190 306 198 326 204" stroke="#f0476f" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M166 156 L124 168 L164 180Z" fill="#ffb52e"/><path d="M164 168 L124 168 L164 180Z" fill="#e08a12"/>
+<circle cx="200" cy="156" r="10" fill="#fff"/><circle cx="198" cy="157" r="6" fill="#2c0f2e"/>
+</svg>
+</div></section>
+
+<style>
+.menu{background:var(--white);padding-block:clamp(40px,6vw,84px)}
+.top{display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:space-between;margin-bottom:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--plum);background:#fff;color:var(--plum);font:700 16px Figtree,system-ui,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--plum);color:#fff}
+#free[aria-pressed=true]{background:var(--berry);border-color:var(--berry);color:#fff}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;list-style:none;margin:0;padding:0}
+.items li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:18px 0;border-bottom:2px solid var(--pink)}
+.items h3{font-size:22px}
+.items b{font-size:19px;font-variant-numeric:tabular-nums}
+.items p{grid-column:1/-1;color:#5b4260}
+.items em{font-style:normal;font-weight:700;color:var(--berry)}
+@media(max-width:680px){.items{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="menu" id="menu"><div class="in">
+<div class="top"><h2>On the menu today</h2><button class="btn line" id="free" type="button" aria-pressed="false">Dairy-free only</button></div>
+<div class="tabs" id="tabs" role="group" aria-label="Menu sections"></div>
+<ul class="items" id="items" aria-live="polite"></ul>
+</div></section>
+
+<style>
+.fav{background:var(--pink)}
+.fav .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,70px);padding-block:clamp(36px,5vw,70px)}
+.fav svg{width:100%;height:auto;max-height:420px}
+.fav p{font-size:19px;margin:16px 0 24px}
+@media(max-width:680px){.fav .in{grid-template-columns:minmax(0,1fr)}.fav svg{max-height:280px}}
+</style>
+<section class="fav"><div class="in">
+<svg viewBox="0 0 460 400" role="img" aria-label="Iced latte in a tall glass with a caramelised banana slice on the rim">
+<ellipse cx="248" cy="374" rx="150" ry="16" fill="#eeb1be"/>
+<path d="M150 70 H310 L290 366 Q230 380 170 366Z" fill="#fff"/>
+<path d="M157 150 H303 L298 220 H162Z" fill="#fff4e8"/>
+<path d="M162 218 C200 236 250 200 299 220 L290 360 Q230 374 170 360Z" fill="#a9572f"/>
+<path d="M165 262 C210 284 250 250 296 266 L290 360 Q230 374 170 360Z" fill="#5d2420"/>
+<g fill="#fff" fill-opacity=".72"><rect x="180" y="130" width="46" height="46" rx="9" transform="rotate(-12 203 153)"/><rect x="236" y="140" width="44" height="44" rx="9" transform="rotate(14 258 162)"/><rect x="204" y="180" width="42" height="42" rx="9" transform="rotate(8 225 201)"/></g>
+<path d="M276 72 H310 L290 366 Q276 370 262 371Z" fill="#f2c6d0" fill-opacity=".6"/>
+<path d="M166 92 L184 340" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<path d="M250 20 L226 330" stroke="#c4103f" stroke-width="13" stroke-linecap="round"/>
+<g transform="rotate(12 316 76)"><ellipse cx="316" cy="76" rx="48" ry="44" fill="#d9822b"/><ellipse cx="312" cy="73" rx="41" ry="37" fill="#ffd978"/><path d="M286 62 C300 44 330 46 342 64" stroke="#d9822b" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#a65c17"><circle cx="308" cy="76" r="4"/><circle cx="320" cy="70" r="4"/><circle cx="318" cy="86" r="4"/></g></g>
+</svg>
+<div><h2 data-f="heroDrink"></h2><p data-f="heroDrinkText"></p><a class="btn" href="#visit">Come and try it</a></div>
+</div></section>
+
+<style>
+.story{background:var(--plum);color:#fff;padding-block:clamp(44px,7vw,96px)}
+.story .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,6vw,90px);align-items:start}
+.story p+p{margin-top:16px}
+.steps{list-style:none;margin:28px 0 0;padding:0;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.steps li{border-top:4px solid var(--sun);padding-top:14px}
+.steps b{display:block;font:400 26px Caprasimo,Georgia,serif;color:var(--pink)}
+@media(max-width:680px){.story .in,.steps{grid-template-columns:minmax(0,1fr)}.steps{gap:16px}}
+</style>
+<section class="story" id="story"><div class="in">
+<h2 data-f="storyTitle"></h2><div id="storyText"></div><ol class="steps" id="steps"></ol>
+</div></section>
+
+<style>
+.visit{background:var(--sun);padding-block:clamp(40px,6vw,84px)}
+.visit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,6vw,90px)}
+.visit h2{margin-bottom:18px}
+.visit address{font-style:normal;font-size:21px;font-weight:700;margin-bottom:8px}
+.visit .acts{margin-top:22px}
+.hrs{list-style:none;margin:0;padding:0}
+.hrs li{display:flex;justify-content:space-between;gap:12px;padding:11px 16px;border-radius:12px;font-variant-numeric:tabular-nums}
+.hrs li.t{background:#fff;font-weight:700}
+footer{background:var(--sun);border-top:2px solid var(--plum)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding-block:22px 30px}
+@media(max-width:680px){.visit .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="visit" id="visit"><div class="in">
+<div><h2>Find your seat</h2><address data-f="address"></address><p data-f="parking"></p><p style="margin-top:10px">Call <b data-f="phone"></b></p>
+<div class="acts"><button class="btn" id="copy" type="button">Copy address</button></div></div>
+<div><h2>Opening hours</h2><ul class="hrs" id="hrs"></ul></div>
+</div></section>
+<footer><div class="in"><span>Noonbird, a sample cafe</span><span>Design and website by Navya, navyacreatives.com</span></div></footer>
+
+<script>
+{
+/* EDIT HERE FOR A REAL CAFE. Everything on the page comes from this block. */
+const CAFE={
+ name:'Noonbird',
+ intro:'Espresso, matcha and warm things from the oven, made by two people who will learn your order.',
+ heroDrink:'The caramelised banana latte',
+ heroDrinkText:'Banana slowly cooked in brown sugar, a double shot and cold milk. It started as a weekend special and never left the board.',
+ storyTitle:'We started with one trailer and a borrowed grinder',
+ story:['Noonbird began on Saturday mornings in a car park, with a queue that surprised us. Two years later we have a door, a proper oven and chairs that do not fold.','We still roast in small batches, bake before sunrise and close when the last cup is finished.'],
+ steps:[['Trailer','Weekends at the market'],['Pop-up','Three months in a friend’s shop'],['Our own door','Open six days a week']],
+ address:'18 Example Street, Your Town',
+ parking:'Free parking behind the building. Step-free entrance on the left side.',
+ phone:'555-0142',
+ timeZone:'America/New_York',
+ /* Sunday first. [open, close] in 24-hour time, or null when closed. */
+ hours:[['8:00','14:00'],null,['7:00','14:00'],['7:00','14:00'],['7:00','14:00'],['7:00','14:00'],['8:00','14:00']],
+ menu:{
+  Coffee:[['Caramelised banana latte','6.25','Brown sugar banana, double shot, milk',0],['Flat white','4.50','Two shots, very little foam',0],['Slow drip','4.00','Changes weekly, ask what is on',1],['Orange tonic espresso','5.50','Cold, bitter, bright',1]],
+  'Matcha and tea':[['Iced strawberry matcha','6.50','Crushed berries, oat milk',1],['Hot matcha','5.25','Whisked to order',1],['Cardamom chai','4.75','Simmered with whole spices and milk',0],['Hibiscus cooler','4.50','No caffeine, a little lime',1]],
+  'From the oven':[['Brown butter banana bread','4.25','Thick slice, warm',0],['Seeded breakfast roll','7.50','Egg, greens, chilli jam',1],['Almond orange cake','5.00','Made without flour or dairy',1],['Cheese and herb scone','4.50','Best before ten',0]]
+ }
+};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+document.querySelectorAll('[data-f]').forEach(e=>e.textContent=CAFE[e.dataset.f]);
+$('storyText').innerHTML=CAFE.story.map(p=>`<p>${esc(p)}</p>`).join('');
+$('steps').innerHTML=CAFE.steps.map(s=>`<li><b>${esc(s[0])}</b>${esc(s[1])}</li>`).join('');
+let tab=Object.keys(CAFE.menu)[0],free=false;
+const draw=()=>{
+ $('tabs').innerHTML=Object.keys(CAFE.menu).map(k=>`<button type="button" aria-pressed="${k===tab}">${esc(k)}</button>`).join('');
+ $('items').innerHTML=CAFE.menu[tab].filter(m=>!free||m[3]).map(m=>`<li><h3>${esc(m[0])}</h3><b>$${esc(m[1])}</b><p>${esc(m[2])}${m[3]?'. <em>Dairy-free</em>':''}</p></li>`).join('');
+ $('free').setAttribute('aria-pressed',free);
+};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.textContent;draw();[...$('tabs').children].find(x=>x.textContent===tab).focus()}});
+$('free').addEventListener('click',()=>{free=!free;draw()});
+draw();
+const D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],min=t=>t.split(':').reduce((h,m)=>h*60+ +m,0),
+ say=t=>{let [h,m]=t.split(':');return (h%12||12)+(m==='00'?'':':'+m)+(h<12?' am':' pm')};
+const clock=()=>{
+ const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:CAFE.timeZone,weekday:'long',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ const d=D.indexOf(p.weekday),n=p.hour*60+ +p.minute,h=CAFE.hours[d],open=h&&n>=min(h[0])&&n<min(h[1]);
+ let t;
+ if(open)t='Open now until '+say(h[1]);
+ else if(h&&n<min(h[0]))t='Opens today at '+say(h[0]);
+ else for(let i=1;i<8;i++){const x=CAFE.hours[(d+i)%7];if(x){t='Closed. Opens '+(i===1?'tomorrow':D[(d+i)%7])+' at '+say(x[0]);break}}
+ $('now').className='now'+(open?' open':'');$('now').lastElementChild.textContent=t;
+ $('hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i===d?'t':''}"><span>${D[i]}${i===d?', today':''}</span><span>${CAFE.hours[i]?say(CAFE.hours[i][0])+' to '+say(CAFE.hours[i][1]):'Closed'}</span></li>`).join('');
+};
+clock();setInterval(clock,30000);
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(CAFE.address);$('copy').textContent='Address copied'}catch(e){$('copy').textContent='Select the address above to copy it'}setTimeout(()=>$('copy').textContent='Copy address',2500)});
+}
+</script>
+</body>
+</html>

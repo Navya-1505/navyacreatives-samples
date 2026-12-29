@@ -1,0 +1,16 @@
+Fingerprints of the sample websites, made 29 December 2026 by Navya, navyacreatives.com
+
+NC-2026-EDEDA79F  apollo-coffee-club/index.html  eebefcdfe5b46ba5080e5d9069928a4326c7ceed7fb90a0cfa51877a4af4b627
+NC-2026-BAD75E70  joy-local-coffee/index.html  949866fbd6d6611e624708bdd78f511ec4adb20f8f7d81b804d53f0fab8fe3ab
+NC-2026-FB6B1C06  sora-cafe/index.html  5e5ecc3a8b9b366e67eaec2c6e20f8e11b7bcc256f312940bdcf384dc9281233
+NC-2026-4382BA89  mr-baker/index.html  8cbe64b4e5a012ff5cd3e53f707b1823c5c0536f422accfd990a37aac146f610
+NC-2026-3358C63E  honey-boy-pizzeria/index.html  5ef0f81d81e46774c37ef677e50d94aaba16c4409ad4d79a882eae1b9bcc2e28
+NC-2026-FE84B83D  manila-bakery/index.html  2bb8d252796aca06cf07b8650aeb6b74a4994956b8267c856ba04c570ea27801
+NC-2026-1F3E69A2  mcrema/index.html  90fe3419a7b01c805a2026d8e0cc1aa819b38e02888066c2b85826373848d693
+NC-2026-3F6AE6D5  messobe/index.html  6e74b2d23f5593669970f9399b8783b4a276be54f0b21d5d1e6f28d413dbfed6
+NC-2026-A451F573  broadway-standard/index.html  5787f81ed6f009003677092811d0af9d07defcc85aed97b94c60f357e7d1dde1
+NC-2026-E14AC9C3  bambbys/index.html  2ed75829e1a6fb6e120d888fd4f3e672cd115a534db5295784fa35847fa1b03a
+NC-2026-464ED7B7  daymonthyear/index.html  7b7886c72aa69fa696864eb917ebeb8f4c3a1f808be36f84ac7084fc541d6513
+NC-2026-A6B5F16E  la-arhea/index.html  48e2cc4aca3806f29582322c9b6efbf8385ab7308bebdfbf975c4d3b34a059d2
+NC-2026-389D074E  zabeel-pets/index.html  a5cbc16204882343075affe41ff092647e6f860e0675dbf60a5e669899646170
+NC-2026-747A78D3  al-sindabad-cafe/index.html  52230ec0c754a315193d02e7edbca3016e5a274dbf5f4f57ee95e35b5b049f91
